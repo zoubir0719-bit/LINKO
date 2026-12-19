@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="linko_black">#0F0F0F</color>
+    <color name="linko_red">#EB2337</color>
+    <color name="linko_white">#FFFFFF</color>
+    <color name="linko_gray">#252525</color>
+    <color name="linko_text_gray">#AAAAAA</color>
+</resources>

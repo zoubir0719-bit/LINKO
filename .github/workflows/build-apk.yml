@@ -13,7 +13,7 @@ jobs:
 
     steps:
       - name: تحميل المشروع
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           ref: main
 
@@ -36,4 +36,3 @@ jobs:
         with:
           name: LINKO-APK
           path: app/build/outputs/apk/debug/app-debug.apk
-          

@@ -6,6 +6,7 @@
     <application
         android:allowBackup="false"
         android:label="LINKO"
+        android:theme="@style/LinkoTheme"
         android:usesCleartextTraffic="false">
 
         <activity
